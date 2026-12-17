@@ -1,0 +1,138 @@
+[
+  {
+    "run_id": "RUN_20261216_124948",
+    "timestamp": "16 Dec 2026, 12:49 PM",
+    "source_name": "spg.csv",
+    "total_records": 4213,
+    "health_score": 44.4,
+    "normal_count": 1870,
+    "weather_count": 1837,
+    "fault_count": 506,
+    "sub_faults": {
+      "Pyranometer / Sensor Drift": 264,
+      "Unspecified Equipment Anomaly": 137,
+      "Panel Soiling / Dust Degradation": 75,
+      "Inverter Trip / String Disconnect": 30
+    },
+    "csv_filename": "RUN_20261216_124948.csv"
+  },
+  {
+    "run_id": "RUN_20261216_121503",
+    "timestamp": "16 Dec 2026, 12:15 PM",
+    "source_name": "test_sample_microgrid.csv",
+    "total_records": 168,
+    "health_score": 68.5,
+    "normal_count": 115,
+    "weather_count": 7,
+    "fault_count": 46,
+    "sub_faults": {
+      "Pyranometer / Sensor Drift": 30,
+      "Unspecified Equipment Anomaly": 11,
+      "Panel Soiling / Dust Degradation": 4,
+      "Inverter Trip / String Disconnect": 1
+    },
+    "csv_filename": "RUN_20261216_121503.csv"
+  },
+  {
+    "run_id": "RUN_20261213_112056",
+    "timestamp": "13 Dec 2026, 11:20 AM",
+    "source_name": "test_sample_microgrid.csv",
+    "total_records": 168,
+    "health_score": 68.5,
+    "normal_count": 115,
+    "weather_count": 7,
+    "fault_count": 46,
+    "sub_faults": {
+      "Pyranometer / Sensor Drift": 30,
+      "Unspecified Equipment Anomaly": 11,
+      "Panel Soiling / Dust Degradation": 4,
+      "Inverter Trip / String Disconnect": 1
+    },
+    "csv_filename": "RUN_20261213_112056.csv"
+  },
+  {
+    "run_id": "RUN_20261213_103656",
+    "timestamp": "13 Dec 2026, 10:36 AM",
+    "source_name": "microgrid_weather_expanded.csv",
+    "total_records": 720,
+    "health_score": 58.8,
+    "normal_count": 423,
+    "weather_count": 38,
+    "fault_count": 259,
+    "sub_faults": {
+      "Pyranometer / Sensor Drift": 148,
+      "Unspecified Equipment Anomaly": 86,
+      "Inverter Trip / String Disconnect": 15,
+      "Panel Soiling / Dust Degradation": 10
+    },
+    "csv_filename": "RUN_20261213_103656.csv"
+  },
+  {
+    "run_id": "RUN_20261213_102308",
+    "timestamp": "13 Dec 2026, 10:23 AM",
+    "source_name": "test_sample_microgrid.csv",
+    "total_records": 168,
+    "health_score": 68.5,
+    "normal_count": 115,
+    "weather_count": 7,
+    "fault_count": 46,
+    "sub_faults": {
+      "Pyranometer / Sensor Drift": 30,
+      "Unspecified Equipment Anomaly": 11,
+      "Panel Soiling / Dust Degradation": 4,
+      "Inverter Trip / String Disconnect": 1
+    },
+    "csv_filename": "RUN_20261213_102308.csv"
+  },
+  {
+    "run_id": "RUN_20261125_120219",
+    "timestamp": "25 Nov 2026, 12:02 PM",
+    "source_name": "7-Day Test Scenario",
+    "total_records": 168,
+    "health_score": 68.5,
+    "normal_count": 115,
+    "weather_count": 7,
+    "fault_count": 46,
+    "sub_faults": {
+      "Pyranometer / Sensor Drift": 30,
+      "Unspecified Equipment Anomaly": 11,
+      "Panel Soiling / Dust Degradation": 4,
+      "Inverter Trip / String Disconnect": 1
+    },
+    "csv_filename": "RUN_20261125_120219.csv"
+  },
+  {
+    "run_id": "RUN_20261125_120202",
+    "timestamp": "25 Nov 2026, 12:02 PM",
+    "source_name": "7-Day Test Scenario",
+    "total_records": 168,
+    "health_score": 68.5,
+    "normal_count": 115,
+    "weather_count": 7,
+    "fault_count": 46,
+    "sub_faults": {
+      "Pyranometer / Sensor Drift": 30,
+      "Unspecified Equipment Anomaly": 11,
+      "Panel Soiling / Dust Degradation": 4,
+      "Inverter Trip / String Disconnect": 1
+    },
+    "csv_filename": "RUN_20261125_120202.csv"
+  },
+  {
+    "run_id": "RUN_20261125_114706",
+    "timestamp": "25 Nov 2026, 11:47 AM",
+    "source_name": "test_sample_microgrid.csv",
+    "total_records": 168,
+    "health_score": 68.5,
+    "normal_count": 115,
+    "weather_count": 7,
+    "fault_count": 46,
+    "sub_faults": {
+      "Pyranometer / Sensor Drift": 30,
+      "Unspecified Equipment Anomaly": 11,
+      "Panel Soiling / Dust Degradation": 4,
+      "Inverter Trip / String Disconnect": 1
+    },
+    "csv_filename": "RUN_20261125_114706.csv"
+  }
+]

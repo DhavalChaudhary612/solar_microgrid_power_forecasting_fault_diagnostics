@@ -1,0 +1,32 @@
+{
+    "XGBoost Forecaster": {
+        "r2": 0.826,
+        "mae": 272.11,
+        "rmse": 378.87,
+        "mape": 64.96
+    },
+    "Ensemble (XGB+ET+GB)": {
+        "r2": 0.8244,
+        "mae": 275.0,
+        "rmse": 380.6,
+        "mape": 66.55
+    },
+    "Random Forest": {
+        "r2": 0.8195,
+        "mae": 275.15,
+        "rmse": 385.94,
+        "mape": 66.14
+    },
+    "Gradient Boosting": {
+        "r2": 0.8195,
+        "mae": 273.18,
+        "rmse": 385.91,
+        "mape": 65.09
+    },
+    "Ridge Regression": {
+        "r2": 0.7992,
+        "mae": 297.82,
+        "rmse": 407.07,
+        "mape": 71.82
+    }
+}
