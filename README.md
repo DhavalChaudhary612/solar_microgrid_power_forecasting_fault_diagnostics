@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Micro-Grid Solar Power Yield Prediction and Virtual Fault Diagnostics
 ### Machine Learning-Based Power Forecasting and Anomaly Decoupling System (M.Tech Project)
 
@@ -166,3 +167,6 @@ Open your web browser at `http://localhost:8501` to interact with:
 - **What-If Scenario Simulator:** Real-time sliders for irradiance, ambient temperature, cloud cover, and fault injection (dust soiling, inverter trip, sensor drift).
 - **Live Weather API Feed:** Real-time streaming forecasts for Bhadla, Pavagada, and worldwide solar hubs.
 - **Batch CSV Diagnostics:** Upload custom plant logs and export audit reports.
+=======
+# solar_microgrid_power_forecasting_fault_diagnostics
+>>>>>>> 27c3bde317ac3711c707a52db4ee6a5cea6e8f85
